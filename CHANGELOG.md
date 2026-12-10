@@ -1,5 +1,9 @@
 # Changelog
 
+## 6.5.1
+
+* Fix deprecations
+
 ## 6.5.0
 
 * Update petitparser to 7.0.1
