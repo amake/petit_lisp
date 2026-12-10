@@ -48,7 +48,7 @@ class LispGrammarDefinition extends GrammarDefinition {
   Parser splice() => string(',@') & ref0(atom);
 
   Parser space() => whitespace() | ref0(comment);
-  Parser comment() => char(';') & Token.newlineParser().neg().star();
+  Parser comment() => char(';') & newline().neg().star();
   Parser bracket(String brackets, Parser parser) =>
       char(brackets[0]) & parser & char(brackets[1]);
 }
